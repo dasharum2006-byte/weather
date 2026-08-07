@@ -4,17 +4,69 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Weather</title>
-    <link rel="stylesheet" href="style.css">
+    <!--rel - role of file type - в каком формате -->
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">  
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <div class="weather-box">
-        <h2>Погода в городе</h2>
-        <input type="text" id="city-input" placeholder="Введите город...">
-        <button id="search-btn">Узнать погоду</button>
-         <div class="result">
-            <h2 id="city-name">Москва</h2>
-             <div id="temerature">-- C</div>
-             <div id="description"> Ожидание запроса</div>
+        <div class="first">
+        <h2>Weather Duck</h2>
+            <div class="searching-city">
+            <input type="text" class="city-input" id="city-input" placeholder="Введите город...">
+                <button  class="search-btn" id="search-btn">
+                <img src="assets/searchblack.svg" class="searchblack" alt="Значек поиска">
+                </button>
+            </div>
+        </div>
+         <div class="current-weather">
+            <div id="city-name"></div>
+             <div class="cur">
+            <div class="icon-temperature">
+                    <div id="temperatureс" class="temperature-current">--</div>
+                    <img id="weather-icon">
+                </div>
+                <div class="right-coloumn">
+                    <div class="windSpCu">
+                        <h4>Скорость ветра</h4>
+                        <div id="wind-speed-current"></div>
+                    </div>
+                    <div class="humiditycur">
+                        <h4>Влажность</h4>
+                        <div id="humidity-current"></div>
+                    </div>
+                </div>
+                </div>
+              <div id="description"> Ожидание запроса</div>
+         </div>
+         <div class="forecast-weather-section">
+            <h2>Завтра</h2>
+            <div class="forecast-weather-container">
+            <!--  утро -->
+              <div class="forecast-weather-item">
+                <span class="morning-forecast">Утро</span>
+                <img id="tomorrow-morning-icon" src="" alt="Иконка утра">
+                <span id="tomorrow-morning-temp" class="tom-mor-te">--</span>
+                </div>
+                <!-- обед -->
+                 <div class="forecast-weather-item">
+                <span class="day-forecast">День</span>
+                <img id="tomorrow-day-icon" src="" alt="Иконка обеда">
+                <span id="tomorrow-day-temp" class="tom-day-te">--</span>
+                </div>
+                <!-- вечер -->
+                 <div class="forecast-weather-item">
+                <span class="evening-forecast">Вечер</span>
+                <img id="tomorrow-evening-icon" src="" alt="Иконка вечера">
+                <span id="tomorrow-evening-temp" class="tom-ev-te">--</span>
+                </div>
+                <!-- ночь -->
+                 <div class="forecast-weather-item">
+                <span class="night-forecast">Ночь</span>
+                <img id="tomorrow-night-icon" src="" alt="Иконка ночи">
+                <span id="tomorrow-night-temp" class="tom-ng-te">--</span>
+                </div>
+            </div>
          </div>
     </div>
     <script src="config.js"></script>
